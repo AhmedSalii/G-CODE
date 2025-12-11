@@ -1,0 +1,5 @@
+{
+  "name": "G-Code Master: Interactive CNC Simulator",
+  "description": "An interactive, web-based G-code simulator for learning and visualizing CNC machine toolpaths. Features a code editor, a 2D canvas plotter, step-by-step execution, and an integrated G-code reference to provide a hands-on learning experience.",
+  "requestFramePermissions": []
+}
